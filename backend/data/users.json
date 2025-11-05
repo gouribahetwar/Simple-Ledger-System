@@ -1,0 +1,28 @@
+[
+  {
+    "id": "a5cfc6eb-1743-4682-88b5-c38251e7d391",
+    "name": "Gouri",
+    "email": "gouribahetwar0@gmail.com",
+    "mobile": "6269435402",
+    "userId": "Gouri",
+    "password": "$2a$10$qy9vu5P2JRpwfBSyyR8Y1OO6bWsqT5723XqXHmE1Q/W9YCGJOEDeW",
+    "role": "user",
+    "investedAmount": 0,
+    "dailyEarning": 0,
+    "monthlyEarning": 0,
+    "createdAt": "2025-11-05T15:04:25.068Z"
+  },
+  {
+    "id": "d609e829-8758-45a6-b5d0-07d6a5926ba9",
+    "name": "Priyank",
+    "email": "michealhussy@gmail.com",
+    "mobile": "6269435402",
+    "userId": "Priyank",
+    "password": "$2a$10$AL9rW20LNB.Fup3.cUWHe.azeCLSkNpEsGIziREYAnzbb5j1rK.bS",
+    "role": "user",
+    "investedAmount": 0,
+    "dailyEarning": 0,
+    "monthlyEarning": 0,
+    "createdAt": "2025-11-05T15:33:15.120Z"
+  }
+]
